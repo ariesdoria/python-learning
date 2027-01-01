@@ -42,14 +42,14 @@ This repository includes different exercises and small programming challenges de
 
 Some of the exercises include:
 
-- ATM Withdrawal Simulator \
-- Password Guessing Game \
-- Multiplication Table Generator \
-- Countdown Timer \
-- Quiz Game \
-- Employee Overtime Payroll Calculator \
-- Inventory Stock Checker \
-- Student Grades Report \
+- ATM Withdrawal Simulator\
+- Password Guessing Game\
+- Multiplication Table Generator\
+- Countdown Timer\
+- Quiz Game\
+- Employee Overtime Payroll Calculator\
+- Inventory Stock Checker\
+- Student Grades Report\
 - Shopping Cart Simulator
 
 *More exercises will be added as I continue learning.
